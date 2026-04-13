@@ -10,7 +10,10 @@ Create the file that defines your priority. The top URL is the one APT will alwa
 sudo nano /etc/apt/mirrors.list
 ```
 
-Paste these two lines:
+Paste these two lines: (Find Best mirror for your country)
+Link for Debian Mirror List: https://www.debian.org/mirror/list
+- Don't Use My mirror blindly. It may responds very slow.
+
 ```
 https://mirror.limda.net/debian/
 https://mirror.xeonbd.com/debian/
@@ -23,10 +26,7 @@ Now, update your main sources file to use that pool. This syntax allows APT to f
 ```
 sudo nano /etc/apt/sources.list
 ```
-Replace the contents with this: (Find Best mirror for your country)
-
-Link for Debian Mirror List: https://www.debian.org/mirror/list
-- Don't Use My mirror blindly. It may responds very slow.
+Replace the contents with this: 
 
 ```
 # Local Mirror Pool (Limda primary, XeonBD fallback)
