@@ -10,9 +10,11 @@ Create the file that defines your priority. The top URL is the one APT will alwa
 sudo nano /etc/apt/mirrors.list
 ```
 
-Paste these two lines: (Find Best mirror for your country)
+Find Best mirror for your country
 Link for Debian Mirror List: https://www.debian.org/mirror/list
 - Don't Use My mirror blindly. It may responds very slow.
+
+Paste these two lines: (These are mirror links, U can use more than two) 
 
 ```
 https://mirror.limda.net/debian/
